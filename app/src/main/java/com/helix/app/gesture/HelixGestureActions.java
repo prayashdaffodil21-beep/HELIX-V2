@@ -4,7 +4,7 @@ import com.helix.app.ControlService;
 
 public class HelixGestureActions {
     public void onLockGesture() {
-        ControlService.lockPhone();
+        ControlService.clearRecentAppsAndLock();
     }
 
     public void onSnapGesture() {
